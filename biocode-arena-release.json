@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "e4a8dd2c9b523124c485174925ff5cde64667020c700ff9493bd62ca72d30ba0",
+  "bench": "genecalling",
+  "provenance": {
+    "backend": "codex",
+    "cli_version": "codex-cli 0.177.3",
+    "context": "none",
+    "development_id": "20261211T183452031760_genecalling_codex_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "cc1cc3b8307dcf77f3ff20cd5cac6b9f2532d9476a67a19ab12d83b7bde4366f",
+    "mode": "agent",
+    "model": "gpt-6.3-astra",
+    "prompt_sha256": "67cd14141b284e4ea9f63465d32257552331676f20a419fab6f206f7de31f3fe",
+    "reasoning_effort": "xhigh"
+  },
+  "schema_version": 1,
+  "software": "Rivulet CDS"
+}
